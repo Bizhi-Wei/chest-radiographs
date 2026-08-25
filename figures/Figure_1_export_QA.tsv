@@ -1,0 +1,5 @@
+format	path	width_mm	height_mm	resolution_dpi	file_size_bytes	generated_by
+svg	<project-root>/04_reports/figures_submission_v18/main/Figure_1_workflow_v18.svg	183	114	vector	205853	R grid/grDevices; pdftocairo format conversion
+pdf	<project-root>/04_reports/figures_submission_v18/main/Figure_1_workflow_v18.pdf	183	114	vector	9768	R grid/grDevices; pdftocairo format conversion
+png	<project-root>/04_reports/figures_submission_v18/main/Figure_1_workflow_v18.png	183	114	600	567045	R grid/grDevices; pdftocairo format conversion
+tiff	<project-root>/04_reports/figures_submission_v18/main/Figure_1_workflow_v18.tiff	183	114	600	34864284	R grid/grDevices; pdftocairo format conversion

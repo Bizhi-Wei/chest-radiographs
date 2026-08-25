@@ -1,0 +1,5 @@
+﻿model,excluded_patients,n,threshold,roc_auc,pr_auc,balanced_accuracy,sensitivity,specificity,ppv,brier,ece,predicted_positive_rate,roc_auc_ci_low,roc_auc_ci_high,sensitivity_ci_low,sensitivity_ci_high,specificity_ci_low,specificity_ci_high
+ResNet18-pediatric,85,14994,0.45,0.9304,0.9254,0.7673,0.9607,0.5739,0.6592,0.1787,0.2015,0.6729,0.9244,0.9355,0.9553,0.966,0.5621,0.5862
+MobileNetV3-Small-pediatric,85,14994,0.345,0.9268,0.9217,0.6713,0.9815,0.3612,0.5686,0.1676,0.2018,0.7971,0.9208,0.9321,0.978,0.985,0.3505,0.3721
+ResNet18-multires-full,85,14994,0.195,0.9191,0.9146,0.7828,0.9405,0.6252,0.6828,0.154,0.1445,0.636,0.9125,0.9248,0.9332,0.9471,0.614,0.6359
+MobileNetV3-Small-multires-full,85,14994,0.16,0.8973,0.8819,0.7512,0.9509,0.5516,0.6453,0.1333,0.0634,0.6804,0.8904,0.9046,0.9448,0.9572,0.5394,0.5631

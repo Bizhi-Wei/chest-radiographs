@@ -94,6 +94,10 @@ FIGURE_FILES = [
     "supplementary/Supplementary_Figure_S4_probability_ecdf",
 ]
 
+FIGURE_SOURCE_FILES = [
+    "main/Figure_1_workflow.tex",
+]
+
 ABSOLUTE_PATH = re.compile(r"(?:[A-Za-z]:[\\/]|/mnt/[a-z]/)")
 PRIVATE_ROOTS = (
     re.compile(r"E:" + r"\\胸部X光肺炎AI诊断研究", re.IGNORECASE),
@@ -320,7 +324,7 @@ def validate_release() -> None:
     for path in sorted(item for item in RELEASE.rglob("*") if item.is_file()):
         if path.suffix.lower() in prohibited_suffixes:
             errors.append(f"Prohibited binary/data file: {path.relative_to(RELEASE)}")
-        if path.suffix.lower() in {".csv", ".json", ".md", ".py", ".txt", ".cff"}:
+        if path.suffix.lower() in {".csv", ".json", ".md", ".py", ".tex", ".txt", ".cff"}:
             text = path.read_text(encoding="utf-8-sig", errors="replace")
             for pattern in PRIVATE_ROOTS:
                 if pattern.search(text):
@@ -349,6 +353,11 @@ def main() -> None:
                 ROOT / "04_reports/figures_submission_v2" / f"{stem}{suffix}",
                 RELEASE / "figures" / f"{stem}{suffix}",
             )
+    for filename in FIGURE_SOURCE_FILES:
+        copy_file(
+            ROOT / "04_reports/figures_submission_v2" / filename,
+            RELEASE / "figures" / filename,
+        )
     write_release_documents()
     validate_release()
     write_file_manifest()

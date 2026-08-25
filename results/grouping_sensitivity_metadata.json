@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "bootstrap_seed": 20260805,
+  "bootstrap_samples": 1000,
+  "split_algorithm": "exact subset-sum 70/15/15 per class, identical to the primary split",
+  "primary_rule": "PNEUMONIA by person<N>; NORMAL by NORMAL2-IM-<n>/IM-<n>",
+  "models_frozen": true,
+  "thresholds": {
+    "ResNet18": 0.45,
+    "MobileNetV3-Small": 0.345
+  }
+}

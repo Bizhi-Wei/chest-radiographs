@@ -1,0 +1,25 @@
+{
+  "extends": "04_reports/rsna_independent_domain_shift_20260823 (script 44)",
+  "analyses": {
+    "recalibration": {
+      "split": "patient-level stratified, seed 20260824; calibration pool 20% of patients, evaluation on the held-out remainder",
+      "corrections": "single-parameter additive logit intercept and temperature divisor fitted on calibration images only (log loss); decisions at 0.5 after correction; raw frozen thresholds as comparator",
+      "size_curve_fractions_of_pool": [
+        0.05,
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    "overlap_exclusion": "removes the 85 patients shared with the NIH images_001 proof-of-concept cohort and recomputes frozen-threshold metrics",
+    "view_stratification": "AP vs PA frozen-threshold metrics (hidden-stratification probe)",
+    "oracle_thresholds": "descriptive rescue only; never used for formal metrics"
+  },
+  "bootstrap": {
+    "samples": 1000,
+    "seed": 20260805,
+    "unit": "NIH Patient ID"
+  },
+  "models_frozen": true,
+  "predictions_cache": "predictions.csv (per-image probabilities for the four frozen checkpoints)"
+}

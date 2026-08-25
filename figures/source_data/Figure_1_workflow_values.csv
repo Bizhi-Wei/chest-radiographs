@@ -1,0 +1,20 @@
+﻿key,value,display,evidence_path,evidence_locator
+prior_placeholders,746,+746 placeholders,05_manuscript/Leakage_aware_pneumonia_JXST_submission_v17.md,Data audit and leakage-controlled cohort
+source_images,5856,"5,856 real images",04_reports/clean_rebuild_20260706/source_image_inventory.csv,row count before exact-duplicate removal
+exact_duplicates_removed,32,32 exact duplicates removed,04_reports/clean_rebuild_20260706/exact_duplicate_audit.csv,redundant duplicate records removed
+retained_images,5824,"5,824 real images",04_reports/clean_rebuild_20260706/patient_split_manifest.csv,retained manifest row count
+train_images,4077,"Train 4,077",04_reports/clean_rebuild_20260706/patient_split_summary.csv,split=train
+validation_images,874,Val 874,04_reports/clean_rebuild_20260706/patient_split_summary.csv,split=validation
+test_images,873,Test 873,04_reports/clean_rebuild_20260706/patient_split_summary.csv,split=test
+mnist_test_images,624,624 transformed images,04_reports/pneumoniamnist_overlap_summary.json,total
+mapping_confirmed,549,549 confirmed,04_reports/pneumoniamnist_overlap_summary.json,confirmed
+mapping_probable,1,1 probable,04_reports/pneumoniamnist_overlap_summary.json,probable
+mapping_ambiguous,48,48 ambiguous,04_reports/pneumoniamnist_overlap_summary.json,ambiguous
+mapping_unmatched,26,26 unmatched,04_reports/pneumoniamnist_overlap_summary.json,unmatched
+mapping_train,366,Train 366,04_reports/pneumoniamnist_overlap_summary.json,train
+mapping_validation,75,Val 75,04_reports/pneumoniamnist_overlap_summary.json,validation
+mapping_test,109,Test 109,04_reports/pneumoniamnist_overlap_summary.json,test
+stress_images,108,108 images,04_reports/pneumoniamnist_overlap_summary.json,stress
+stress_groups,68,68 groups,04_reports/pneumoniamnist_overlap_summary.json,groups
+stress_normal,32,32 NORMAL,05_manuscript/Leakage_aware_pneumonia_JXST_submission_v17.md,Figure 1 legend
+stress_pneumonia,76,76 PNEUMONIA,05_manuscript/Leakage_aware_pneumonia_JXST_submission_v17.md,Figure 1 legend

@@ -1,0 +1,9 @@
+﻿architecture,run,seed,epochs_trained,threshold,cache,stress_balanced_accuracy,stress_specificity,stress_sensitivity,stress_roc_auc,stress_pr_auc,stress_hcr_normal,internal28_balanced_accuracy,internal28_specificity
+MobileNetV3-Small,mobilenet_v3_small_seed42,42.0,12.0,0.47,True,0.618421,0.25,0.986842,0.905428,0.958631,0.730769,0.845494,0.700422
+MobileNetV3-Small,mobilenet_v3_small_seed446,446.0,23.0,0.165,True,0.703125,0.40625,1.0,0.960938,0.98033,0.551724,0.954164,0.924051
+MobileNetV3-Small,mobilenet_v3_small,20260822.0,11.0,0.16,True,0.65625,0.3125,1.0,0.917763,0.963871,0.666667,0.838379,0.687764
+ResNet18,resnet18_seed42,42.0,20.0,0.035,True,0.6875,0.375,1.0,0.997944,0.999122,0.612903,0.92012,0.848101
+ResNet18,resnet18_seed446,446.0,14.0,0.11,True,0.59375,0.1875,1.0,0.988487,0.995367,0.806452,0.946511,0.907173
+ResNet18,resnet18,20260822.0,14.0,0.195,False,0.90625,0.8125,1.0,0.990543,0.996022,0.103448,0.959498,0.953586
+MobileNetV3-Small,mean_sd_over_3_seeds,,,,,0.6593 +/- 0.0424,0.3229 +/- 0.0786,0.9956 +/- 0.0076,0.9280 +/- 0.0291,0.9676 +/- 0.0113,0.6497 +/- 0.0907,0.8793 +/- 0.0649,0.7707 +/- 0.1329
+ResNet18,mean_sd_over_3_seeds,,,,,0.7292 +/- 0.1604,0.4583 +/- 0.3207,1.0000 +/- 0.0000,0.9923 +/- 0.0050,0.9968 +/- 0.0020,0.5076 +/- 0.3631,0.9420 +/- 0.0201,0.9030 +/- 0.0529

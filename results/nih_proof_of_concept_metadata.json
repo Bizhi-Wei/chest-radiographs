@@ -1,0 +1,21 @@
+{
+  "cohort": "NIH ChestX-ray14 (images_001 archive subset)",
+  "selection": {
+    "cases": "Finding Labels contains Pneumonia (single- or multi-label)",
+    "controls": "No Finding, patient-disjoint, 2:1 ratio, <=3 images/patient",
+    "seed": 42
+  },
+  "interpretation": "independent, predominantly adult domain-shift demonstration and superseded small-sample proof of concept (65 pneumonia-labelled images / 48 patients); not pediatric clinical validation; labels are text-mined not gold-standard; the larger adjudicated RSNA cohort supersedes this run for the manuscript",
+  "models_frozen": true,
+  "thresholds": {
+    "ResNet18-pediatric": 0.45,
+    "MobileNetV3-Small-pediatric": 0.345,
+    "ResNet18-multires-full": 0.195,
+    "MobileNetV3-Small-multires-full": 0.16
+  },
+  "bootstrap": {
+    "samples": 1000,
+    "seed": 20260805,
+    "unit": "NIH Patient ID"
+  }
+}

@@ -1,0 +1,7 @@
+﻿metric,ci_low,ci_high,bootstrap_valid
+accuracy,0.945202,0.971998,1000
+f1,0.961035,0.980844,1000
+sensitivity,0.957483,0.983196,1000
+specificity,0.892426,0.957457,1000
+roc_auc,0.986084,0.994519,1000
+pr_auc,0.994354,0.998102,1000

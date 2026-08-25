@@ -1,0 +1,31 @@
+{
+  "title": "Leakage-aware evaluation of deep learning for pediatric pneumonia classification on chest radiographs: v18 code and derived data",
+  "version": "v18",
+  "publication_date": "2026-08-25",
+  "creators": [
+    {
+      "name": "Wei, Bizhi",
+      "orcid": "https://orcid.org/0009-0008-9481-3024"
+    }
+  ],
+  "description": "Privacy-audited analysis code, de-identified derived manifests, predictions, bootstrap outputs, tables and non-image figures aligned with manuscript v18. Original radiographs, DICOM images, arrays and model weights are not redistributed.",
+  "keywords": [
+    "pediatric pneumonia",
+    "chest radiograph",
+    "data leakage",
+    "provenance audit",
+    "calibration",
+    "domain shift"
+  ],
+  "license": {
+    "id": "MIT"
+  },
+  "notes": "Code is MIT licensed; derived non-code materials are CC BY 4.0. A DOI is minted only if the author connects or uploads this GitHub release to Zenodo.",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Bizhi-Wei/chest-radiographs",
+      "resource_type": "software"
+    }
+  ]
+}

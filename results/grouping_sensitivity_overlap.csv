@@ -1,0 +1,4 @@
+﻿variant,primary_rule_patients_in_multiple_splits,total_primary_rule_patients
+A_primary,0,3117
+B_strict,0,3117
+C_loose,718,3117

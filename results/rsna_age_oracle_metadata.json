@@ -1,0 +1,13 @@
+{
+  "extends": "04_reports/rsna_operating_point_recovery_20260824 (script 45) using its predictions cache",
+  "analyses": {
+    "age_stratification": "frozen-threshold metrics by age group (<18 vs >=18 years) with patient-level bootstrap intervals",
+    "oracle_threshold_bootstrap": "oracle (spec>=0.90, max sensitivity) and Youden thresholds recomputed on 1,000 patient-level bootstrap resamples; distribution width of the 'right' threshold; descriptive only, feeds no formal metric"
+  },
+  "bootstrap": {
+    "samples": 1000,
+    "seed": 20260805,
+    "unit": "NIH Patient ID"
+  },
+  "models_frozen": true
+}

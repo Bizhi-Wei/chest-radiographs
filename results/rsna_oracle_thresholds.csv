@@ -1,0 +1,5 @@
+﻿model,frozen_threshold,frozen_specificity,oracle_threshold_spec_0.90,sensitivity_at_spec_0.90,oracle_threshold_spec_0.97,sensitivity_at_spec_0.97,youden_threshold,youden_sensitivity,youden_specificity
+ResNet18-pediatric,0.45,0.5733,0.9659,0.8216,0.9963,0.6158,0.9565,0.839,0.889
+MobileNetV3-Small-pediatric,0.345,0.3617,0.8354,0.8086,0.9302,0.5873,0.7932,0.8513,0.8659
+ResNet18-multires-full,0.195,0.6254,0.9795,0.7895,0.9993,0.5782,0.9434,0.832,0.868
+MobileNetV3-Small-multires-full,0.16,0.5517,0.7823,0.7191,0.9433,0.4513,0.6152,0.8187,0.8312

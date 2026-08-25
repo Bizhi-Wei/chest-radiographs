@@ -1,0 +1,13 @@
+{
+  "positive_controls": 549,
+  "positive_min": 0.8709922432899475,
+  "positive_p1": 0.911462721824646,
+  "positive_p5": 0.9346264839172364,
+  "positive_median": 0.9681439995765686,
+  "hardest_negative_max": 0.9766376614570618,
+  "hardest_negative_p99": 0.9741653203964233,
+  "hardest_negative_median": 0.9545011520385742,
+  "cutoff": 0.9766376614570618,
+  "cutoff_rule": "hardest-negative max (distributions overlap; maximally conservative)",
+  "distributions_separated": false
+}

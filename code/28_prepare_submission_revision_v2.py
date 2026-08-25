@@ -43,7 +43,6 @@ from torchvision import datasets, models, transforms
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -519,52 +518,17 @@ def add_panel_label(axis: plt.Axes, label: str) -> None:
 
 
 def figure_1_workflow() -> None:
-    fig, ax = plt.subplots(figsize=(12.2, 7.2))
-    ax.set_xlim(0, 12.2)
-    ax.set_ylim(0, 7.2)
-    ax.axis("off")
-
-    def box(x: float, y: float, w: float, h: float, text: str, fill: str, edge: str = "#4B5563", size: float = 8.3) -> None:
-        patch = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.03,rounding_size=0.05", linewidth=0.9, edgecolor=edge, facecolor=fill)
-        ax.add_patch(patch)
-        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=size, linespacing=1.2)
-
-    def arrow(x1: float, y1: float, x2: float, y2: float, color: str = "#6B7280", style: str = "-") -> None:
-        ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle="-|>", mutation_scale=11, linewidth=1.1, color=color, linestyle=style))
-
-    ax.text(0.2, 6.85, "a", fontsize=12, fontweight="bold")
-    ax.text(0.55, 6.85, "Data provenance and primary internal evaluation", fontsize=11, fontweight="bold")
-    box(0.4, 5.5, 2.2, 0.85, "Prior local working copy\n+746 label-encoded placeholders", "#FDE8E7", "#B94A48", 7.8)
-    box(0.4, 4.2, 2.2, 0.75, "Prior checkpoints, thresholds,\ncalibration and manuscript discarded", "#F6F6F6", "#6B7280", 7.8)
-    arrow(1.5, 5.5, 1.5, 4.95, "#B94A48")
-
-    box(3.05, 5.5, 2.0, 0.85, "5,856 verified real\nKermany source images", "#E8F1F7", "#2F6B8A")
-    box(5.55, 5.5, 1.8, 0.85, "SHA-256 audit\n32 redundant exact\nduplicates removed", "#EEF4E8", "#648A45", 7.7)
-    box(7.85, 5.5, 1.65, 0.85, "5,824 retained\nreal images", "#E8F1F7", "#2F6B8A")
-    box(10.0, 5.5, 1.8, 0.85, "Patient/group split\nTrain 4,077\nVal 874 | Test 873", "#FFF3DC", "#C47A2C", 7.7)
-    arrow(5.05, 5.93, 5.55, 5.93)
-    arrow(7.35, 5.93, 7.85, 5.93)
-    arrow(9.5, 5.93, 10.0, 5.93)
-
-    box(0.5, 2.85, 2.1, 1.0, "Frozen-model internal test\nResNet18 and MobileNetV3-Small\nValidation-selected thresholds", "#E8F1F7", "#2F6B8A", 7.7)
-    box(3.05, 2.85, 1.9, 1.0, "Five repeated\nstratified group splits\nindependent reinitialization", "#F1EAF4", "#7A5C8E", 7.7)
-    box(5.4, 2.85, 1.9, 1.0, "Calibration\nValidation-fitted temperature\nGroup-bootstrap uncertainty", "#E8F3EF", "#2A9D8F", 7.7)
-    box(7.75, 2.85, 1.9, 1.0, "Near-duplicate audit\nHashes, SSIM and\nImageNet embeddings", "#F6F2E8", "#9B7B3B", 7.7)
-    box(10.1, 2.85, 1.6, 1.0, "Grad-CAM\nerror audit", "#F6F6F6", "#6B7280", 8.0)
-    for x in (1.55, 4.0, 6.35, 8.7, 10.9):
-        arrow(10.9, 5.5, x, 3.85, "#A0A0A0")
-
-    ax.text(0.2, 2.35, "b", fontsize=12, fontweight="bold")
-    ax.text(0.55, 2.35, "Post hoc PneumoniaMNIST provenance and preprocessing-shift analysis", fontsize=11, fontweight="bold")
-    box(0.5, 0.65, 2.2, 1.1, "PneumoniaMNIST test\n624 transformed 28x28 images\nSame Kermany source collection", "#FDE8E7", "#B94A48", 7.8)
-    box(3.25, 0.65, 2.2, 1.1, "Source-overlap audit\n549 confirmed | 1 probable\n48 ambiguous | 26 unmatched", "#FFF3DC", "#C47A2C", 7.8)
-    box(6.0, 0.65, 2.3, 1.1, "Accepted mappings by\ninternal split\nTrain 366 | Val 75 | Test 109", "#F1EAF4", "#7A5C8E", 7.8)
-    box(8.85, 0.65, 2.85, 1.1, "Held-out-source-matched\nsame-source stress subset\n108 images | 68 groups\n32 NORMAL | 76 PNEUMONIA\nNo tuning or recalibration", "#E8F3EF", "#2A9D8F", 7.25)
-    arrow(2.7, 1.2, 3.25, 1.2)
-    arrow(5.45, 1.2, 6.0, 1.2)
-    arrow(8.3, 1.2, 8.85, 1.2)
-    ax.text(6.1, 0.12, "The same-source stress subset evaluates preprocessing and threshold stability, not independent clinical generalization.", ha="center", fontsize=8.4, color="#7F1D1D")
-    save_figure(fig, MAIN_FIGURES, "Figure_1_workflow")
+    # Figure 1 is authored in TikZ so box dimensions and line wrapping remain
+    # deterministic. Do not overwrite it with the retired matplotlib layout.
+    source = MAIN_FIGURES / "Figure_1_workflow.tex"
+    outputs = [source.with_suffix(suffix) for suffix in (".png", ".pdf", ".svg")]
+    missing = [path for path in (source, *outputs) if not path.exists() or path.stat().st_size < 1000]
+    if missing:
+        names = ", ".join(str(path) for path in missing)
+        raise RuntimeError(
+            "Figure 1 must be compiled from the authoritative LaTeX/TikZ source before running this script. "
+            f"Missing or empty files: {names}"
+        )
 
 
 def calibration_points(labels: np.ndarray, probabilities: np.ndarray, bins: int = 10) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -830,7 +794,7 @@ def write_figure_contract() -> None:
     lines = [
         "# Submission v2 figure contract",
         "",
-        "All figures use the existing Python/matplotlib analysis workflow and formal clean results only.",
+        "Figure 1 uses an authoritative LaTeX/TikZ source; Figures 2–4 and Supplementary Figures S1–S4 use the existing Python/matplotlib analysis workflow. All figures use formal clean results only.",
         "",
         "| Figure | Core conclusion | Evidence role | Archetype |",
         "|---|---|---|---|",

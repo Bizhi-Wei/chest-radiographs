@@ -1,0 +1,32 @@
+{
+  "cohort": "RSNA Pneumonia Detection Challenge 2018 (derived from NIH ChestX-ray14; adjudicated radiologist labels)",
+  "source_files": {
+    "images": "mdai_rsna_project_images_2018-07-20 (30,000 DICOM, JPEG baseline, MONOCHROME2)",
+    "annotations": "pneumonia-challenge-annotations-adjudicated-kaggle_2018.json (Calculated label group; zero class conflicts)",
+    "mappings": "pneumonia-challenge-dataset-mappings_2018.json (100% NIH Patient ID match)"
+  },
+  "selection": {
+    "cases": "Calculated class == Lung Opacity",
+    "controls": "Calculated class == Normal, patient-disjoint, 2:1 ratio, <=3 images/patient",
+    "excluded_class": "No Lung Opacity / Not Normal",
+    "seed": 42
+  },
+  "grouping_unit": "NIH Patient ID (12,233 unique patients in the labelled pool)",
+  "overlap_with_nih_images001_cohort": {
+    "patients": 85,
+    "images": 32
+  },
+  "interpretation": "independent, predominantly adult domain-shift demonstration; not pediatric clinical validation; cases are radiographic pneumonia-like lung opacities, not microbiologically confirmed pneumonia",
+  "models_frozen": true,
+  "thresholds": {
+    "ResNet18-pediatric": 0.45,
+    "MobileNetV3-Small-pediatric": 0.345,
+    "ResNet18-multires-full": 0.195,
+    "MobileNetV3-Small-multires-full": 0.16
+  },
+  "bootstrap": {
+    "samples": 1000,
+    "seed": 20260805,
+    "unit": "NIH Patient ID"
+  }
+}

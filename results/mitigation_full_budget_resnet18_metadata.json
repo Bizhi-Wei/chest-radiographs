@@ -1,0 +1,28 @@
+{
+  "seed": 20260822,
+  "device": "cuda",
+  "architecture": "resnet18",
+  "train_resolutions": [
+    224,
+    160,
+    112,
+    64,
+    32,
+    28
+  ],
+  "resolution_sampling": "uniform per training image",
+  "epochs_max": 25,
+  "early_stopping": "validation balanced accuracy, patience 7",
+  "epochs_trained": 14,
+  "threshold_source": "internal validation only",
+  "threshold": 0.19499999999999998,
+  "target_domain_used_for_training_or_selection": false,
+  "determinism": {
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "use_deterministic_algorithms": "warn_only",
+    "cublas_workspace_config": ":4096:8"
+  },
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8"
+}

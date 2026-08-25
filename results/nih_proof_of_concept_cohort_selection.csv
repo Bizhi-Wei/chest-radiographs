@@ -1,0 +1,196 @@
+﻿image,Finding Labels,patient_id,age,gender,view,role,label
+00000013_010.png,Effusion|Pneumonia|Pneumothorax,13,60,M,AP,case,1
+00000032_012.png,Atelectasis|Consolidation|Edema|Pneumonia,32,54,F,AP,case,1
+00000056_000.png,Nodule|Pneumonia,56,76,M,PA,case,1
+00000061_012.png,Edema|Effusion|Infiltration|Pleural_Thickening|Pneumonia,61,77,M,AP,case,1
+00000061_015.png,Pneumonia,61,77,M,AP,case,1
+00000144_001.png,Pneumonia,144,82,M,AP,case,1
+00000150_002.png,Atelectasis|Infiltration|Pneumonia,150,55,F,AP,case,1
+00000165_001.png,Pneumonia,165,76,M,PA,case,1
+00000193_019.png,Pneumonia,193,54,M,AP,case,1
+00000211_013.png,Cardiomegaly|Edema|Effusion|Infiltration|Pneumonia,211,59,F,AP,case,1
+00000211_018.png,Cardiomegaly|Effusion|Pneumonia,211,59,F,AP,case,1
+00000218_000.png,Infiltration|Pneumonia,218,33,M,PA,case,1
+00000218_001.png,Pneumonia,218,33,M,PA,case,1
+00000261_002.png,Pneumonia,261,39,F,AP,case,1
+00000261_007.png,Infiltration|Pneumonia,261,41,F,PA,case,1
+00000310_001.png,Pneumonia,310,59,M,AP,case,1
+00000398_002.png,Infiltration|Pneumonia,398,64,F,PA,case,1
+00000415_001.png,Fibrosis|Infiltration|Nodule|Pneumonia,415,68,F,AP,case,1
+00000459_041.png,Edema|Infiltration|Pneumonia,459,54,F,AP,case,1
+00000468_029.png,Cardiomegaly|Infiltration|Nodule|Pneumonia,468,31,M,AP,case,1
+00000468_040.png,Infiltration|Pneumonia|Pneumothorax,468,31,M,PA,case,1
+00000499_008.png,Pneumonia,499,34,F,PA,case,1
+00000506_013.png,Edema|Effusion|Pneumonia,506,27,M,AP,case,1
+00000506_015.png,Edema|Effusion|Infiltration|Pneumonia,506,27,M,AP,case,1
+00000506_016.png,Edema|Effusion|Pneumonia,506,27,M,AP,case,1
+00000573_008.png,Fibrosis|Infiltration|Pneumonia,573,44,M,PA,case,1
+00000583_034.png,Atelectasis|Infiltration|Pneumonia,583,40,F,AP,case,1
+00000583_045.png,Pneumonia,583,40,F,PA,case,1
+00000591_004.png,Effusion|Infiltration|Pleural_Thickening|Pneumonia,591,62,M,PA,case,1
+00000688_002.png,Atelectasis|Pneumonia,688,65,F,PA,case,1
+00000710_003.png,Fibrosis|Pneumonia,710,57,F,PA,case,1
+00000766_005.png,Pleural_Thickening|Pneumonia,766,31,M,AP,case,1
+00000766_006.png,Edema|Effusion|Nodule|Pneumonia,766,32,M,AP,case,1
+00000766_007.png,Edema|Effusion|Nodule|Pneumonia,766,32,M,AP,case,1
+00000766_010.png,Effusion|Pneumonia,766,32,M,AP,case,1
+00000766_017.png,Edema|Effusion|Pneumonia,766,32,M,AP,case,1
+00000766_018.png,Edema|Effusion|Pneumonia,766,32,M,AP,case,1
+00000772_002.png,Nodule|Pneumonia,772,45,F,PA,case,1
+00000773_001.png,Atelectasis|Pneumonia,773,67,M,PA,case,1
+00000798_025.png,Pneumonia,798,64,F,AP,case,1
+00000798_039.png,Effusion|Infiltration|Pneumonia,798,64,F,AP,case,1
+00000831_001.png,Atelectasis|Emphysema|Infiltration|Pneumonia,831,17,M,AP,case,1
+00000877_030.png,Edema|Effusion|Infiltration|Pneumonia,877,38,M,AP,case,1
+00000893_000.png,Pneumonia,893,43,F,PA,case,1
+00000910_001.png,Atelectasis|Pneumonia,910,56,F,PA,case,1
+00000915_005.png,Infiltration|Pneumonia,915,21,F,PA,case,1
+00000963_007.png,Pneumonia,963,35,M,PA,case,1
+00001018_005.png,Pneumonia,1018,59,M,AP,case,1
+00001021_000.png,Pneumonia,1021,25,F,PA,case,1
+00001054_002.png,Atelectasis|Pneumonia,1054,12,M,PA,case,1
+00001108_004.png,Atelectasis|Pneumonia,1108,50,M,PA,case,1
+00001162_000.png,Pneumonia,1162,81,M,AP,case,1
+00001182_004.png,Pneumonia,1182,28,M,PA,case,1
+00001200_000.png,Atelectasis|Pneumonia,1200,21,M,AP,case,1
+00001235_001.png,Effusion|Fibrosis|Pneumonia,1235,35,F,PA,case,1
+00001247_011.png,Pneumonia,1247,43,M,AP,case,1
+00001248_003.png,Consolidation|Effusion|Pneumonia,1248,38,F,PA,case,1
+00001250_001.png,Atelectasis|Pneumonia,1250,66,F,PA,case,1
+00001250_006.png,Infiltration|Pneumonia,1250,66,F,AP,case,1
+00001255_031.png,Infiltration|Pneumonia,1255,13,M,AP,case,1
+00001285_001.png,Edema|Infiltration|Pneumonia,1285,33,M,AP,case,1
+00001285_002.png,Edema|Infiltration|Pneumonia,1285,33,M,AP,case,1
+00001301_039.png,Edema|Effusion|Pneumonia,1301,57,F,AP,case,1
+00001317_000.png,Infiltration|Pneumonia,1317,48,M,PA,case,1
+00001317_002.png,Pneumonia,1317,48,M,PA,case,1
+00000882_005.png,No Finding,882,51,F,AP,control,0
+00000814_000.png,No Finding,814,66,F,PA,control,0
+00001125_002.png,No Finding,1125,53,M,PA,control,0
+00001153_003.png,No Finding,1153,64,M,AP,control,0
+00000298_000.png,No Finding,298,72,F,PA,control,0
+00000809_001.png,No Finding,809,39,M,PA,control,0
+00001193_000.png,No Finding,1193,51,F,PA,control,0
+00000281_001.png,No Finding,281,70,F,PA,control,0
+00001099_000.png,No Finding,1099,23,F,AP,control,0
+00000292_000.png,No Finding,292,58,F,PA,control,0
+00000080_000.png,No Finding,80,64,F,PA,control,0
+00000222_000.png,No Finding,222,64,F,PA,control,0
+00000327_003.png,No Finding,327,58,F,PA,control,0
+00000138_000.png,No Finding,138,61,F,PA,control,0
+00000764_000.png,No Finding,764,40,M,PA,control,0
+00000541_003.png,No Finding,541,48,F,PA,control,0
+00000368_010.png,No Finding,368,35,M,AP,control,0
+00000770_000.png,No Finding,770,43,F,PA,control,0
+00001072_001.png,No Finding,1072,12,M,PA,control,0
+00000892_001.png,No Finding,892,45,M,AP,control,0
+00000116_030.png,No Finding,116,74,F,AP,control,0
+00000414_000.png,No Finding,414,46,M,PA,control,0
+00001178_000.png,No Finding,1178,39,F,PA,control,0
+00000551_000.png,No Finding,551,69,F,PA,control,0
+00000385_002.png,No Finding,385,64,F,PA,control,0
+00000732_003.png,No Finding,732,85,F,PA,control,0
+00000439_000.png,No Finding,439,49,F,PA,control,0
+00001107_001.png,No Finding,1107,48,M,PA,control,0
+00000667_000.png,No Finding,667,50,M,PA,control,0
+00000181_000.png,No Finding,181,45,F,PA,control,0
+00001319_002.png,No Finding,1319,20,M,PA,control,0
+00000631_005.png,No Finding,631,25,M,AP,control,0
+00001327_002.png,No Finding,1327,57,F,PA,control,0
+00000922_001.png,No Finding,922,20,M,PA,control,0
+00000462_000.png,No Finding,462,49,F,AP,control,0
+00000790_001.png,No Finding,790,33,F,AP,control,0
+00000039_000.png,No Finding,39,75,M,PA,control,0
+00000118_014.png,No Finding,118,73,M,PA,control,0
+00001216_000.png,No Finding,1216,56,M,AP,control,0
+00000271_002.png,No Finding,271,42,F,AP,control,0
+00000937_000.png,No Finding,937,28,F,PA,control,0
+00000071_003.png,No Finding,71,69,F,PA,control,0
+00000197_001.png,No Finding,197,68,M,PA,control,0
+00001004_000.png,No Finding,1004,66,M,PA,control,0
+00000782_001.png,No Finding,782,82,M,PA,control,0
+00000935_001.png,No Finding,935,18,M,PA,control,0
+00001187_006.png,No Finding,1187,66,F,PA,control,0
+00000865_004.png,No Finding,865,40,M,PA,control,0
+00001074_000.png,No Finding,1074,11,F,PA,control,0
+00000186_000.png,No Finding,186,64,M,PA,control,0
+00000580_003.png,No Finding,580,53,M,PA,control,0
+00001078_001.png,No Finding,1078,68,M,PA,control,0
+00000752_001.png,No Finding,752,21,F,PA,control,0
+00001222_005.png,No Finding,1222,41,M,PA,control,0
+00001332_003.png,No Finding,1332,16,M,AP,control,0
+00000373_000.png,No Finding,373,22,F,PA,control,0
+00001217_001.png,No Finding,1217,58,F,PA,control,0
+00000950_000.png,No Finding,950,40,F,AP,control,0
+00001332_001.png,No Finding,1332,13,M,AP,control,0
+00000412_000.png,No Finding,412,56,M,PA,control,0
+00000035_000.png,No Finding,35,79,M,PA,control,0
+00000196_000.png,No Finding,196,33,M,PA,control,0
+00000489_002.png,No Finding,489,42,M,AP,control,0
+00000408_000.png,No Finding,408,74,F,PA,control,0
+00000964_000.png,No Finding,964,56,M,PA,control,0
+00000230_006.png,No Finding,230,60,M,AP,control,0
+00000674_000.png,No Finding,674,74,F,PA,control,0
+00000996_005.png,No Finding,996,37,M,PA,control,0
+00001277_001.png,No Finding,1277,20,M,PA,control,0
+00000568_000.png,No Finding,568,35,M,AP,control,0
+00000510_000.png,No Finding,510,31,F,PA,control,0
+00000260_000.png,No Finding,260,53,F,PA,control,0
+00001128_000.png,No Finding,1128,62,F,AP,control,0
+00000318_004.png,No Finding,318,53,F,PA,control,0
+00000509_001.png,No Finding,509,75,F,PA,control,0
+00000115_000.png,No Finding,115,49,F,PA,control,0
+00000827_002.png,No Finding,827,29,M,AP,control,0
+00000722_000.png,No Finding,722,29,M,PA,control,0
+00001295_000.png,No Finding,1295,18,F,PA,control,0
+00000613_003.png,No Finding,613,65,M,PA,control,0
+00001183_001.png,No Finding,1183,52,F,PA,control,0
+00001129_002.png,No Finding,1129,51,F,PA,control,0
+00000561_002.png,No Finding,561,58,M,PA,control,0
+00000443_000.png,No Finding,443,46,M,PA,control,0
+00000982_000.png,No Finding,982,62,F,AP,control,0
+00001245_001.png,No Finding,1245,59,M,PA,control,0
+00000447_001.png,No Finding,447,62,F,PA,control,0
+00000731_005.png,No Finding,731,46,M,PA,control,0
+00001079_000.png,No Finding,1079,16,M,PA,control,0
+00000788_001.png,No Finding,788,23,F,AP,control,0
+00001023_000.png,No Finding,1023,57,F,PA,control,0
+00000370_005.png,No Finding,370,59,F,PA,control,0
+00001327_003.png,No Finding,1327,60,F,PA,control,0
+00001267_000.png,No Finding,1267,15,F,AP,control,0
+00001136_000.png,No Finding,1136,12,F,PA,control,0
+00000986_000.png,No Finding,986,29,F,PA,control,0
+00000744_000.png,No Finding,744,68,M,PA,control,0
+00000748_000.png,No Finding,748,23,F,PA,control,0
+00000494_003.png,No Finding,494,63,F,PA,control,0
+00000322_002.png,No Finding,322,32,M,AP,control,0
+00001203_005.png,No Finding,1203,48,M,PA,control,0
+00001050_000.png,No Finding,1050,49,F,PA,control,0
+00000500_004.png,No Finding,500,69,F,PA,control,0
+00000444_003.png,No Finding,444,44,M,PA,control,0
+00000479_000.png,No Finding,479,64,F,PA,control,0
+00001327_004.png,No Finding,1327,61,F,PA,control,0
+00000857_002.png,No Finding,857,40,M,PA,control,0
+00000502_001.png,No Finding,502,42,M,PA,control,0
+00001039_002.png,No Finding,1039,40,F,AP,control,0
+00000492_001.png,No Finding,492,52,F,AP,control,0
+00000669_000.png,No Finding,669,47,M,PA,control,0
+00000242_002.png,No Finding,242,52,F,PA,control,0
+00000571_003.png,No Finding,571,48,M,PA,control,0
+00000359_006.png,No Finding,359,72,F,PA,control,0
+00000430_002.png,No Finding,430,71,F,PA,control,0
+00001319_001.png,No Finding,1319,19,M,PA,control,0
+00000231_007.png,No Finding,231,56,F,PA,control,0
+00001055_002.png,No Finding,1055,13,F,PA,control,0
+00000225_000.png,No Finding,225,63,F,PA,control,0
+00000202_001.png,No Finding,202,66,M,AP,control,0
+00001121_001.png,No Finding,1121,57,M,PA,control,0
+00000508_002.png,No Finding,508,27,M,AP,control,0
+00000282_001.png,No Finding,282,65,F,PA,control,0
+00000052_001.png,No Finding,52,64,M,PA,control,0
+00001068_000.png,No Finding,1068,49,F,PA,control,0
+00001278_007.png,No Finding,1278,53,F,AP,control,0
+00001204_001.png,No Finding,1204,50,F,PA,control,0
+00000420_001.png,No Finding,420,65,F,PA,control,0
+00001237_000.png,No Finding,1237,37,M,PA,control,0
+00000860_001.png,No Finding,860,57,M,PA,control,0

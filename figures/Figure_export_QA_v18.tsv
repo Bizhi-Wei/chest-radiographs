@@ -1,0 +1,17 @@
+figure	format	file	final_width_mm	final_height_mm	resolution_dpi	pixel_width	pixel_height	file_size_bytes	backend	qa_status
+Figure 1	pdf	Figure_1_workflow_v18.pdf	183	113.96	vector	vector	vector	9768	R grid/grDevices (script 48); R file-level QA (script 49)	PASS
+Figure 1	svg	Figure_1_workflow_v18.svg	183	113.96	vector	vector	vector	205853	R grid/grDevices (script 48); R file-level QA (script 49)	PASS
+Figure 1	png	Figure_1_workflow_v18.png	183	113.96	600	4317	2692	567045	R grid/grDevices (script 48); R file-level QA (script 49)	PASS
+Figure 1	tiff	Figure_1_workflow_v18.tiff	183	113.96	600	4317	2692	34864284	R grid/grDevices (script 48); R file-level QA (script 49)	PASS
+Figure 2	pdf	Figure_2_internal_performance_v18.pdf	183	139.45	vector	vector	vector	40644	R versioned export of frozen editable vector source	PASS
+Figure 2	svg	Figure_2_internal_performance_v18.svg	183	139.45	vector	vector	vector	60354	R versioned export of frozen editable vector source	PASS
+Figure 2	png	Figure_2_internal_performance_v18.png	183	139.45	600	4323	3294	440119	R-controlled Poppler render; R-native baseline TIFF writer	PASS
+Figure 2	tiff	Figure_2_internal_performance_v18.tiff	183	139.45	600	4323	3294	42720078	R-controlled Poppler render; R-native baseline TIFF writer	PASS
+Figure 3	pdf	Figure_3_paired_probability_shift_v18.pdf	183	89.15	vector	vector	vector	48397	R versioned export of frozen editable vector source	PASS
+Figure 3	svg	Figure_3_paired_probability_shift_v18.svg	183	89.15	vector	vector	vector	64483	R versioned export of frozen editable vector source	PASS
+Figure 3	png	Figure_3_paired_probability_shift_v18.png	183	89.15	600	4323	2106	312716	R-controlled Poppler render; R-native baseline TIFF writer	PASS
+Figure 3	tiff	Figure_3_paired_probability_shift_v18.tiff	183	89.15	600	4323	2106	27312906	R-controlled Poppler render; R-native baseline TIFF writer	PASS
+Figure 4	pdf	Figure_4_repeated_split_performance_v18.pdf	183	81.58	vector	vector	vector	48801	R versioned export of frozen editable vector source	PASS
+Figure 4	svg	Figure_4_repeated_split_performance_v18.svg	183	81.58	vector	vector	vector	29731	R versioned export of frozen editable vector source	PASS
+Figure 4	png	Figure_4_repeated_split_performance_v18.png	183	81.58	600	4323	1927	194821	R-controlled Poppler render; R-native baseline TIFF writer	PASS
+Figure 4	tiff	Figure_4_repeated_split_performance_v18.tiff	183	81.58	600	4323	1927	24991455	R-controlled Poppler render; R-native baseline TIFF writer	PASS

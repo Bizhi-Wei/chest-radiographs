@@ -1,0 +1,14 @@
+{
+  "extends": "04_reports/rsna_operating_point_recovery_20260824 (script 45) using its predictions cache and recalibration split",
+  "analyses": {
+    "gender_stratification": "frozen-threshold metrics by recorded gender (M/F) with patient-level bootstrap intervals",
+    "view_conditional_recalibration": "one additive logit intercept fitted per view position (AP/PA) on calibration-pool images of that view; evaluated per view on the held-out evaluation set at threshold 0.5; comparators are the raw frozen threshold and the pooled all-view intercept; fitted parameters estimated once, bootstrap resamples evaluation patients only"
+  },
+  "bootstrap": {
+    "samples": 1000,
+    "seed": 20260805,
+    "unit": "NIH Patient ID"
+  },
+  "models_frozen": true,
+  "interpretation": "within-study method-reusability evidence: the same stratification audit and single-parameter repair recipe were applied without model-specific modification across the evaluated demographic and acquisition strata; effects remained checkpoint- and stratum-dependent; descriptive, not a deployable calibration"
+}
