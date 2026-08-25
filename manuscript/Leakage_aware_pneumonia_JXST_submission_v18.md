@@ -498,13 +498,13 @@ Leakage-aware internal evaluation produced high discrimination, while controlled
 
 ## Data availability
 
-The Kermany radiographs, PneumoniaMNIST arrays and the RSNA Pneumonia Detection Challenge images and annotations are publicly available from their original providers and remain subject to the original licences and terms of use. The present study does not redistribute the original images or arrays. De-identified derived inventories, hashes, split manifests, provenance mappings, predictions, bootstrap outputs, external-cohort selection manifests and figure-generation inputs supporting the current public release are available at https://github.com/Bizhi-Wei/chest-radiographs; the v18-aligned release remains an author publication action.
+The Kermany radiographs, PneumoniaMNIST arrays and the RSNA Pneumonia Detection Challenge images and annotations are publicly available from their original providers and remain subject to the original licences and terms of use. The present study does not redistribute the original images or arrays. De-identified derived inventories, hashes, split manifests, provenance mappings, predictions, bootstrap outputs, external-cohort selection manifests and figure-generation inputs supporting the current public release are available at https://github.com/Bizhi-Wei/chest-radiographs/releases/tag/v18.
 
 
 
 ## Code availability
 
-The currently published repository at https://github.com/Bizhi-Wei/chest-radiographs contains the public v3 evidence base through script 40. Scripts 41–48, their derived manifests, the v17/v18 consistency checks and the R source for the revised Figure 1 are prepared locally for the next public release and will be deposited by the author before or upon article publication. The workflow reloads frozen clean checkpoints and regenerates predictions, patient/group-bootstrap intervals, tables and figures without training.
+The v18 public release at https://github.com/Bizhi-Wei/chest-radiographs/releases/tag/v18 contains analysis and audit code through script 51, de-identified derived manifests, the v17/v18 consistency checks, and the R source for the revised Figure 1. The workflow reloads frozen clean checkpoints and regenerates predictions, patient/group-bootstrap intervals, tables and figures without training.
 
 
 
