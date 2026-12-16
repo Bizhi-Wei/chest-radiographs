@@ -1,0 +1,10 @@
+# Install torch and torchvision from the matching CUDA 12.8 wheel index.
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.4.6
+pandas==3.0.3
+Pillow==12.2.0
+pydicom==3.0.2
+scikit-learn==1.9.0
+scipy==1.17.1
+matplotlib==3.11.0

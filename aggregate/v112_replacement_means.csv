@@ -1,0 +1,10 @@
+dataset,arch,mean_pp,lower,same,higher
+Bangladesh,mobile,-3.1707317073170733,2,0,1
+Bangladesh,resnet,-3.089430894308943,3,0,0
+Bangladesh,dense,-7.073170731707317,3,0,0
+RSNA,mobile,-3.252032520325203,2,0,1
+RSNA,resnet,-2.4390243902439024,2,1,0
+RSNA,dense,-9.75609756097561,3,0,0
+internal,mobile,-11.314984709480122,3,0,0
+internal,resnet,-1.2232415902140672,2,0,1
+internal,dense,-11.314984709480122,3,0,0
